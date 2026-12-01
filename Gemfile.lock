@@ -44,7 +44,6 @@ GEM
       fiber-annotation
       fiber-local (~> 1.1)
       json
-    date (3.6.0)
     diff-lcs (1.6.2)
     erb (6.0.7)
     falcon (0.57.0)
@@ -70,9 +69,9 @@ GEM
     io-event (1.22.3)
     io-stream (0.14.0)
       openssl (>= 3.3)
-    jaro_winkler (1.7.0)
-    json (3.1.0)
-    kramdown (2.5.2)
+    jaro_winkler (1.7.1)
+    json (3.2.0)
+    kramdown (2.6.1)
       rexml (>= 3.4.4)
     kramdown-parser-gfm (1.1.0)
       kramdown (~> 2.0)
@@ -95,10 +94,11 @@ GEM
       parser
       rainbow (~> 3.0)
       sorbet-runtime (>= 0.5)
-    parser (3.3.13.0)
+    parser (3.3.14.0)
       ast (~> 2.4.1)
       racc
-    prism (1.9.0)
+    prism (2.1.0-arm64-darwin)
+    prism (2.1.0-x86_64-linux-gnu)
     protocol-hpack (1.5.1)
     protocol-http (0.72.1)
     protocol-http1 (0.41.1)
@@ -114,9 +114,6 @@ GEM
     protocol-url (0.19.0)
     protocol-websocket (0.20.2)
       protocol-http (~> 0.2)
-    psych (5.5.0)
-      date
-      stringio
     racc (1.8.1)
     rack (3.2.9)
     rainbow (3.1.1)
@@ -124,11 +121,12 @@ GEM
       logger
       prism (>= 1.6.0)
       tsort
-    rdoc (7.2.0)
+    rdoc (8.1.0)
       erb
-      psych (>= 4.0.0)
+      prism (>= 1.6.0)
+      rbs (>= 4.0.0)
       tsort
-    regexp_parser (2.13.1)
+    regexp_parser (2.13.4)
     reverse_markdown (3.1.0)
       nokogiri
     rexml (3.4.4)
@@ -149,13 +147,15 @@ GEM
       rubocop-ast (>= 1.49.0, < 2.0)
       ruby-progressbar (~> 1.7)
       unicode-display_width (>= 2.4.0, < 4.0)
-    rubocop-ast (1.51.0)
+    rubocop-ast (1.54.0)
+      ast (~> 2.4)
       parser (>= 3.3.7.2)
       prism (>= 1.7)
+      racc
     ruby-progressbar (1.13.0)
     samovar (2.5.1)
       console (~> 1.0)
-    solargraph (0.62.1)
+    solargraph (0.62.2)
       ast (~> 2.4.3)
       backport (~> 1.2)
       benchmark (~> 0.4)
@@ -169,9 +169,9 @@ GEM
       open3 (~> 0.2.1)
       ostruct (~> 0.6)
       parser (~> 3.0)
-      prism (~> 1.4)
+      prism (~> 2.1)
       rbs (>= 3.10.4)
-      rdoc (~> 7.0)
+      rdoc (>= 7.2)
       reverse_markdown (~> 3.0)
       rubocop (~> 1.76)
       sord (~> 7.0)
@@ -180,7 +180,7 @@ GEM
       yard (~> 0.9, >= 0.9.24)
       yard-activesupport-concern (~> 0.0)
       yard-solargraph (~> 0.1)
-    sorbet-runtime (0.6.13681)
+    sorbet-runtime (0.6.13734)
     sord (7.1.0)
       commander (~> 5.0)
       parlour (~> 9.1)
@@ -189,14 +189,13 @@ GEM
       sorbet-runtime
       yard
     string-format (0.2.0)
-    stringio (3.2.0)
     thor (1.5.0)
-    tilt (2.9.0)
+    tilt (2.10.0)
     tsort (0.2.0)
     unicode-display_width (3.3.0)
       unicode-emoji (~> 4.3)
     unicode-emoji (4.3.0)
-    yard (0.9.45)
+    yard (0.9.46)
     yard-activesupport-concern (0.0.1)
       yard (>= 0.8)
     yard-solargraph (0.1.0)
