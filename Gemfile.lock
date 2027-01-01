@@ -130,7 +130,7 @@ GEM
     reverse_markdown (3.1.0)
       nokogiri
     rexml (3.4.4)
-    roda (3.110.0)
+    roda (3.111.0)
       rack
     roda-websockets (0.1.0)
       async-websocket (~> 0.12)
