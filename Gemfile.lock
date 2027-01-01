@@ -45,7 +45,7 @@ GEM
       fiber-local (~> 1.1)
       json
     diff-lcs (1.6.2)
-    erb (6.0.7)
+    erb (6.1.0)
     falcon (0.57.0)
       async
       async-container (~> 0.20)
@@ -70,7 +70,7 @@ GEM
     io-stream (0.14.0)
       openssl (>= 3.3)
     jaro_winkler (1.7.1)
-    json (3.2.0)
+    json (3.3.2)
     kramdown (2.6.1)
       rexml (>= 3.4.4)
     kramdown-parser-gfm (1.1.0)
@@ -80,15 +80,15 @@ GEM
     localhost (1.8.0)
       bake
     logger (1.7.0)
-    nokogiri (1.19.7-arm64-darwin)
+    nokogiri (1.20.0-arm64-darwin)
       racc (~> 1.4)
-    nokogiri (1.19.7-x86_64-linux-gnu)
+    nokogiri (1.20.0-x86_64-linux-gnu)
       racc (~> 1.4)
     observer (0.1.2)
     open3 (0.2.1)
     openssl (4.0.2)
     ostruct (0.6.3)
-    parallel (2.3.0)
+    parallel (2.3.1)
     parlour (9.1.2)
       commander (~> 5.0)
       parser
@@ -97,8 +97,8 @@ GEM
     parser (3.3.14.0)
       ast (~> 2.4.1)
       racc
-    prism (2.1.0-arm64-darwin)
-    prism (2.1.0-x86_64-linux-gnu)
+    prism (2.3.0-arm64-darwin)
+    prism (2.3.0-x86_64-linux-gnu)
     protocol-hpack (1.5.1)
     protocol-http (0.72.1)
     protocol-http1 (0.41.1)
@@ -117,19 +117,19 @@ GEM
     racc (1.8.1)
     rack (3.2.9)
     rainbow (3.1.1)
-    rbs (4.2.0)
+    rbs (4.4.1)
       logger
       prism (>= 1.6.0)
       tsort
-    rdoc (8.1.0)
+    rdoc (8.2.0)
       erb
       prism (>= 1.6.0)
       rbs (>= 4.0.0)
       tsort
-    regexp_parser (2.13.4)
+    regexp_parser (2.14.2)
     reverse_markdown (3.1.0)
       nokogiri
-    rexml (3.4.4)
+    rexml (3.5.3)
     roda (3.111.0)
       rack
     roda-websockets (0.1.0)
@@ -155,7 +155,7 @@ GEM
     ruby-progressbar (1.13.0)
     samovar (2.5.1)
       console (~> 1.0)
-    solargraph (0.62.2)
+    solargraph (0.63.0)
       ast (~> 2.4.3)
       backport (~> 1.2)
       benchmark (~> 0.4)
@@ -180,7 +180,7 @@ GEM
       yard (~> 0.9, >= 0.9.24)
       yard-activesupport-concern (~> 0.0)
       yard-solargraph (~> 0.1)
-    sorbet-runtime (0.6.13734)
+    sorbet-runtime (0.6.13820)
     sord (7.1.0)
       commander (~> 5.0)
       parlour (~> 9.1)
@@ -195,7 +195,7 @@ GEM
     unicode-display_width (3.3.0)
       unicode-emoji (~> 4.3)
     unicode-emoji (4.3.0)
-    yard (0.9.46)
+    yard (0.9.49)
     yard-activesupport-concern (0.0.1)
       yard (>= 0.8)
     yard-solargraph (0.1.0)
